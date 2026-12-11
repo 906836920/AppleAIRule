@@ -5,6 +5,10 @@ HOST,wps.apple.com
 HOST,guzzoni.apple.com
 HOST,mask-api.fe.apple-dns.net
 HOST,mask-api.icloud.com
+HOST,probe.icloud.com
+HOST,metrics.icloud.com
+HOST-SUFFIX,apple-relay.akamaized.net
+HOST-SUFFIX,apple-carry-relay.cloudflare.com
 HOST-SUFFIX,apple-dns.net
 HOST-SUFFIX,smoot.apple.com
 HOST-SUFFIX,apple-relay.apple.com
